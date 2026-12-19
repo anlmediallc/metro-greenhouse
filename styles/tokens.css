@@ -1,0 +1,15 @@
+:root{
+  --color-obsidian: #0D0D0D;
+  --color-charcoal: #191919;
+  --color-elevated: #24211F;
+  --color-burgundy: #571B24;
+  --color-brass: #B18A4B;
+  --color-brass-hover: #C49A56;
+  --color-cedar: #5A3825;
+  --color-ivory: #F2E9DC;
+  --color-muted: #A8A29A;
+  --color-border: #393431;
+  --color-overlay: rgba(13,13,13,0.72);
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}

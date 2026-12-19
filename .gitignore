@@ -1,0 +1,47 @@
+.DS_Store
+node_modules/
+/.next*/
+out/
+dist/
+build/
+coverage/
+/.netlify/
+*.log
+*.tsbuildinfo
+tmp/
+temp/
+backup/
+backups/
+*.bak
+*.backup
+*.old
+*.orig
+*.swp
+*.swo
+*~
+*.pem
+*.p12
+*.pfx
+*.key
+*service-account*.json
+credentials*.json
+secrets/
+id_rsa
+id_ed25519
+id_ecdsa
+pnpm-lock.yaml
+.env
+.env.*
+.npmrc
+.idea/
+.vscode/
+*.local
+/.history
+
+# Private setup contact; not required by application code.
+/lib/server/metroGreenhouseInternal.ts
+
+# Figma design reference (read-only, never committed)
+design reference/
+design reference/**/.env*
+design reference/**/node_modules/

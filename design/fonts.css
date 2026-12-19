@@ -1,0 +1,11 @@
+/* Fonts: Cormorant Garamond (display) and Inter (body). Use system fallbacks.
+   Note: for production, consider self-hosting font files and updating the @font-face rules. */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Inter:wght@300;400;600;700&display=swap');
+
+:root {
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+html { font-family: var(--font-body); }
