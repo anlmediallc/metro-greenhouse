@@ -8,11 +8,13 @@ import PublicSiteChrome from '../components/PublicSiteChrome';
 import { METRO_BUSINESS_INFO } from '../data/metroGreenhouseBusiness';
 
 export const metadata: Metadata = {
+  metadataBase: new URL(METRO_BUSINESS_INFO.siteUrl),
   title: {
     default: `${METRO_BUSINESS_INFO.storeName} | Ridgewood, NY`,
     template: `%s | ${METRO_BUSINESS_INFO.storeName}`,
   },
   description: `${METRO_BUSINESS_INFO.storeName} website preview for adults 21 and over in Ridgewood, New York. Online sales are disabled.`,
+  robots: { index: false, follow: false },
   icons: {
     icon: '/metro-greenhouse.svg',
   },

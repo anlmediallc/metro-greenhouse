@@ -8,19 +8,27 @@ vi.mock('../../lib/services/HoldService', () => ({
 }));
 
 import HoldService from '../../lib/services/HoldService';
-import { POST } from '../../app/api/holds/route';
+import { POST } from '../../app/api/holds/legacy';
 
 function makeReq(body: any, ip?: string) {
   return new Request('http://localhost/api/holds', { method: 'POST', body: JSON.stringify(body), headers: { 'x-forwarded-for': ip ?? '127.0.0.1' } });
 }
 
-describe('holds route', () => {
+describe('preserved legacy holds handler', () => {
   beforeEach(() => {
     vi.clearAllMocks();
   });
 
   afterEach(() => {
     vi.unstubAllEnvs();
+  });
+
+  it('still blocks local development in the preserved handler', async () => {
+    vi.stubEnv('NODE_ENV', 'development');
+    const res = await POST(makeReq({}));
+    expect(res.status).toBe(403);
+    expect(await res.json()).toMatchObject({ code: 'local_writes_disabled' });
+    expect(HoldService.create).not.toHaveBeenCalled();
   });
 
   it('returns 201 on success', async () => {

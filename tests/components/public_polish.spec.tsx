@@ -16,6 +16,7 @@ import { AvailabilityTag } from '../../components/catalog/CatalogProductCard';
 import NotFound, { metadata as notFoundMetadata } from '../../app/not-found';
 import ErrorPage from '../../app/error';
 import RootLayout, { metadata as rootMetadata } from '../../app/layout';
+import { metadata as homeMetadata } from '../../app/page';
 import SEO from '../../components/SEO';
 import nextConfig from '../../next.config.js';
 
@@ -33,6 +34,20 @@ describe('metadata and SEO', () => {
     expect(JSON.stringify(rootMetadata)).toContain('Ridgewood');
     expect((rootMetadata.title as { template: string }).template).toBe('%s | METRO GREENHOUSE');
     expect(JSON.stringify(rootMetadata)).not.toMatch(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i);
+  });
+
+  it('uses the live site origin for the homepage canonical without assigning it to other pages', () => {
+    expect(rootMetadata.metadataBase?.toString()).toBe('https://metro-greenhouse.netlify.app/');
+    expect(rootMetadata.alternates?.canonical).toBeUndefined();
+    expect(homeMetadata.alternates?.canonical).toBe('/');
+  });
+
+  it('discourages search indexing and link following during the inspection preview', async () => {
+    expect(rootMetadata.robots).toMatchObject({ index: false, follow: false });
+    expect(notFoundMetadata.robots).toMatchObject({ index: false, follow: false });
+    const rules = await nextConfig.headers();
+    const globalRule = rules.find((rule: { source: string }) => rule.source === '/:path*');
+    expect(globalRule?.headers).toContainEqual({ key: 'X-Robots-Tag', value: 'noindex, nofollow' });
   });
 
   it('SEO component has no unverified location claim', () => {

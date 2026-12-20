@@ -1,5 +1,6 @@
 export const METRO_BUSINESS_INFO = {
   storeName: 'METRO GREENHOUSE',
+  siteUrl: 'https://metro-greenhouse.netlify.app',
   legalEntity: {
     name: 'PRIMAFELLA LLC',
     source: 'Client-provided',

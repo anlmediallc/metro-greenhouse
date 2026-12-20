@@ -8,19 +8,27 @@ vi.mock('../../lib/services/RSVPService', () => ({
 }));
 
 import RSVPService from '../../lib/services/RSVPService';
-import { POST } from '../../app/api/rsvps/route';
+import { POST } from '../../app/api/rsvps/legacy';
 
 function makeReq(body: any, ip?: string) {
   return new Request('http://localhost/api/rsvps', { method: 'POST', body: JSON.stringify(body), headers: { 'x-forwarded-for': ip ?? '127.0.0.1' } });
 }
 
-describe('rsvps route', () => {
+describe('preserved legacy rsvps handler', () => {
   beforeEach(() => {
     vi.clearAllMocks();
   });
 
   afterEach(() => {
     vi.unstubAllEnvs();
+  });
+
+  it('still blocks local development in the preserved handler', async () => {
+    vi.stubEnv('NODE_ENV', 'development');
+    const res = await POST(makeReq({}));
+    expect(res.status).toBe(403);
+    expect(await res.json()).toMatchObject({ code: 'local_writes_disabled' });
+    expect(RSVPService.create).not.toHaveBeenCalled();
   });
 
   it('returns 201 on success', async () => {

@@ -1,62 +1,42 @@
-import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 
-vi.mock('../../lib/services/HoldService', () => ({
-  __esModule: true,
-  default: { create: vi.fn() },
-}));
-vi.mock('../../lib/services/RSVPService', () => ({
-  __esModule: true,
-  default: { create: vi.fn() },
-}));
-vi.mock('../../lib/services/db', () => ({
-  getSupabaseClient: vi.fn(),
-  default: vi.fn(),
-}));
-vi.mock('../../lib/supabase/server', () => ({
-  getSupabaseServer: vi.fn(),
-}));
+vi.mock('../../lib/services/HoldService', () => {
+  throw new Error('The active hold route must not load the legacy service.');
+});
+vi.mock('../../lib/services/RSVPService', () => {
+  throw new Error('The active RSVP route must not load the legacy service.');
+});
 
-import HoldService from '../../lib/services/HoldService';
-import RSVPService from '../../lib/services/RSVPService';
 import { POST as postHold } from '../../app/api/holds/route';
 import { POST as postRsvp } from '../../app/api/rsvps/route';
 
-const mkReq = (path: string) =>
-  new Request(`http://localhost/api/${path}`, {
-    method: 'POST',
-    body: JSON.stringify({ name: 'Bob', email: 'b@b.com' }),
-    headers: { 'x-forwarded-for': '127.0.0.1' },
-  });
+const routes: Array<[string, (request: Request) => Promise<Response>]> = [
+  ['holds', postHold],
+  ['rsvps', postRsvp],
+];
 
-describe('local development write guard', () => {
-  const original = process.env.NODE_ENV;
-  const env = process.env as Record<string, string | undefined>;
-
-  beforeEach(() => vi.clearAllMocks());
-  afterEach(() => {
-    env.NODE_ENV = original;
-  });
+describe('inspection preview public write guard', () => {
+  afterEach(() => vi.unstubAllEnvs());
 
   it.each([
-    ['holds', postHold, HoldService],
-    ['rsvps', postRsvp, RSVPService],
-  ] as const)('POST /api/%s is rejected in development before any service call', async (path, handler, service) => {
-    env.NODE_ENV = 'development';
-    const res = await handler(mkReq(path));
-    const json = await res.json();
-    expect(res.status).toBe(403);
-    expect(json.code).toBe('local_writes_disabled');
-    expect(service.create).not.toHaveBeenCalled();
-  });
+    ['development', 'development', undefined, undefined],
+    ['unconfigured production', 'production', undefined, undefined],
+    ['staging', 'production', 'https://pwggudotwyjykqsrsslh.supabase.co', 'https://pwggudotwyjykqsrsslh.supabase.co'],
+    ['other production', 'production', 'https://production.example.test', 'https://production.example.test'],
+  ])('blocks both routes in %s before reading the submission', async (_label, nodeEnv, serverUrl, publicUrl) => {
+    vi.stubEnv('NODE_ENV', nodeEnv);
+    vi.stubEnv('SUPABASE_URL', serverUrl);
+    vi.stubEnv('NEXT_PUBLIC_SUPABASE_URL', publicUrl);
+    vi.stubEnv('STAGING_PUBLIC_WRITES_ENABLED', 'true');
 
-  it.each([
-    ['holds', postHold, HoldService],
-    ['rsvps', postRsvp, RSVPService],
-  ] as const)('POST /api/%s behaves normally in production', async (path, handler, service) => {
-    env.NODE_ENV = 'production';
-    (service.create as any).mockResolvedValue({ success: true, data: { id: '1' } });
-    const res = await handler(mkReq(path));
-    expect(res.status).toBe(201);
-    expect(service.create).toHaveBeenCalledTimes(1);
+    for (const [path, handler] of routes) {
+      const request = new Request(`http://localhost/api/${path}`, { method: 'POST', body: 'invalid JSON' });
+      const readBody = vi.spyOn(request, 'json');
+      const response = await handler(request);
+
+      expect(response.status).toBe(503);
+      expect(await response.json()).toMatchObject({ success: false, code: 'public_submissions_disabled' });
+      expect(readBody).not.toHaveBeenCalled();
+    }
   });
 });
