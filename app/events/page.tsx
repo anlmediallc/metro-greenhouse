@@ -6,7 +6,7 @@ export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
   title: 'Events',
-  description: 'Upcoming and past Prince Optimo events.',
+  description: 'Upcoming and past Metro Greenhouse events.',
 };
 
 export default async function EventsPage() {
@@ -18,7 +18,7 @@ export default async function EventsPage() {
         <div className="mx-auto max-w-[1440px] px-6 py-14 lg:px-20">
           <p className="mb-3 text-xs tracking-[0.3em] text-[var(--color-brass)]">IN-STORE EVENTS</p>
           <h1 className="mb-6 font-light text-[var(--color-ivory)]" style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(2.5rem,5vw,4rem)' }}>
-            Events at <em className="text-[var(--color-brass)]">Prince Optimo</em>
+            Events at <em className="text-[var(--color-brass)]">Metro Greenhouse</em>
           </h1>
           <p className="max-w-xl text-base text-[var(--color-muted)]">Join tastings and in-store events.</p>
         </div>

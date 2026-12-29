@@ -15,7 +15,7 @@ export interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElemen
 
 const variantClasses: Record<ButtonVariant, string> = {
   brass: 'bg-[var(--color-brass)] text-[var(--color-obsidian)] border border-transparent',
-  burgundy: 'bg-[var(--color-burgundy)] text-[var(--color-ivory)] border border-transparent',
+  burgundy: 'bg-[var(--color-forest)] text-[var(--color-white)] border border-[var(--color-red)]',
   outline: 'bg-transparent text-[var(--color-ivory)] border border-[var(--color-border)]',
   ghost: 'bg-transparent text-[var(--color-ivory)] border border-transparent',
   destructive: 'bg-[var(--color-destructive)] text-white border border-transparent',

@@ -14,7 +14,7 @@ export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
   title: 'The Walk-In Humidor',
-  description: 'The Prince Optimo walk-in humidor. Store details are being confirmed.',
+  description: 'The Metro Greenhouse walk-in humidor. Store details are being confirmed.',
 };
 
 const STAFF_PICK_LIMIT = 4;
@@ -29,7 +29,7 @@ export default async function HumidorPage() {
     <>
       <PageHero
         tall
-        eyebrow="PRINCE OPTIMO · THE WALK-IN"
+        eyebrow="METRO GREENHOUSE · THE WALK-IN"
         title={<>Step inside <em className="text-[var(--color-brass)]">the humidor</em></>}
         description="A walk-in humidor presented as a place to browse, ask questions and find a cigar that suits the moment. Store details are still being confirmed."
         imageNote="Store photography coming soon."

@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { name, brand, shortDescription } = result.data;
   return {
     title: brand ? `${name} · ${brand}` : name,
-    description: shortDescription ?? `Details for ${name} from the Prince Optimo collection.`,
+    description: shortDescription ?? `Details for ${name} from the Metro Greenhouse collection.`,
   };
 }
 
@@ -109,7 +109,7 @@ export default async function ProductPage({ params }: Props) {
             </h1>
 
             <div className="mb-6 flex flex-wrap items-center gap-3">
-              {isNew && <span className="bg-[var(--color-burgundy)] px-2.5 py-1 text-[10px] tracking-widest text-[#e8b4b8]">NEW ARRIVAL</span>}
+              {isNew && <span className="border border-[var(--color-red)] bg-[var(--color-forest)] px-2.5 py-1 text-[10px] tracking-widest text-[var(--color-white)]">NEW ARRIVAL</span>}
               {staffPick && <span className="border border-[var(--color-brass)] px-2.5 py-1 text-[10px] tracking-widest text-[var(--color-brass)]">STAFF PICK</span>}
               {limitedRelease && <span className="border border-[var(--color-limited)] px-2.5 py-1 text-[10px] tracking-widest text-[var(--color-limited)]">LIMITED RELEASE</span>}
               <AvailabilityTag availability={availability ?? 'available'} />

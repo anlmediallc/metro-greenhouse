@@ -19,7 +19,7 @@ export default function CigarClubPage() {
     <>
       <PageHero
         eyebrow="MEMBERSHIP · PREVIEW"
-        title={<>The Prince Optimo <em className="text-[var(--color-brass)]">Cigar Club</em></>}
+        title={<>The Metro Greenhouse <em className="text-[var(--color-brass)]">Cigar Club</em></>}
         description="A club experience is part of the design concept. Benefits, eligibility and signup have not been confirmed and are not available yet."
         imageNote="Photography coming soon."
         actions={

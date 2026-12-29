@@ -10,7 +10,7 @@ import {
 
 export const metadata: Metadata = {
   title: 'Visit Us',
-  description: 'Visit information for Prince Optimo. Address and hours are being confirmed.',
+  description: 'Visit information for Metro Greenhouse. Address and hours are being confirmed.',
 };
 
 const VISIT_FAQS: { q: string; a: string }[] = [

@@ -145,10 +145,10 @@ describe('auth page design and accessibility', () => {
     }
     expect(html).toContain('bg-brass');
   });
-  it('shell uses black background, burgundy accent, cream text and a single h1 with a main landmark', () => {
+  it('shell uses the forest background, red brand accent, white text and a single h1 with a main landmark', () => {
     const html = pages[0][1];
     expect(html).toContain('bg-obsidian');
-    expect(html).toContain('border-t-burgundy');
+    expect(html).toContain('border-t-greenhouseRed');
     expect(html).toContain('text-ivory');
     expect(html.match(/<h1/g)?.length).toBe(1);
     expect(html).toContain('<main');

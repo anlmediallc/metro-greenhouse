@@ -7,7 +7,7 @@ export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
   title: 'Brand Directory',
-  description: 'Browse the brands in the Prince Optimo catalog.',
+  description: 'Browse the brands in the Metro Greenhouse catalog.',
 };
 
 const statusClass = 'border border-[var(--color-border)] p-6 text-sm text-[var(--color-muted)]';

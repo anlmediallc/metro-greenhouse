@@ -59,7 +59,7 @@ export default function CatalogProductCard({ product }: { product: ProductUI }) 
           imgClassName="transition-transform duration-700 group-hover:scale-105"
         />
         {isNew && (
-          <span className="absolute left-3 top-3 bg-[var(--color-burgundy)] px-2 py-1 text-[9px] tracking-widest text-[#e8b4b8]">NEW</span>
+          <span className="absolute left-3 top-3 border border-[var(--color-red)] bg-[var(--color-forest)] px-2 py-1 text-[9px] tracking-widest text-[var(--color-white)]">NEW</span>
         )}
         {staffPick && (
           <span className="absolute right-3 top-3 border border-[var(--color-brass)] bg-[var(--color-elevated)] px-2 py-1 text-[9px] tracking-widest text-[var(--color-brass)]">

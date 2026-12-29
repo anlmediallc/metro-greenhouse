@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import { ArrowRight, Menu, Search, X } from 'lucide-react';
 import products from '../data/sample/products';
+import MetroLogo from './MetroLogo';
 
 const navLinks = [
   { label: 'Collection', href: '/catalog' },
@@ -87,11 +88,10 @@ export default function Header() {
       <div className="mx-auto flex h-[4.5rem] max-w-[1440px] items-center justify-between gap-5 px-5 sm:px-8 lg:px-12">
         <Link
           href="/"
-          className="shrink-0 text-2xl font-light text-[var(--color-ivory)]"
-          style={{ fontFamily: 'var(--font-display)' }}
-          aria-label="Prince Optimo home"
+          className="shrink-0"
+          aria-label="Metro Greenhouse home"
         >
-          Prince <em className="text-[var(--color-brass)]">Optimo</em>
+          <MetroLogo className="h-auto w-40 sm:w-48" priority />
         </Link>
 
         <nav className="hidden items-center gap-5 xl:flex" aria-label="Main navigation">

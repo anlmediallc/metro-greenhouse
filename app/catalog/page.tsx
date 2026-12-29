@@ -6,7 +6,7 @@ export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
   title: 'Cigar Collection',
-  description: 'Browse the published Prince Optimo cigar collection by brand, strength and availability.',
+  description: 'Browse the published Metro Greenhouse collection by brand, strength and availability.',
 };
 
 const statusClass = 'border border-[var(--color-border)] p-6 text-sm text-[var(--color-muted)]';

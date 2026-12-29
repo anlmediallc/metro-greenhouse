@@ -74,7 +74,7 @@ describe('AgeGate', () => {
     expect(container.querySelector('[role="dialog"]')).not.toBeNull();
     expect(container.querySelector('[data-testid="agegate-cover"]')).toBeNull();
     expect(container.textContent).toContain('21 or older');
-    expect(container.textContent).toContain('METRO GREENHOUSE');
+    expect(container.querySelector('img[alt="Metro Greenhouse Cannabis Dispensary"]')).not.toBeNull();
   });
 
   it('keeps access restricted after declining and permits returning to the age prompt', () => {

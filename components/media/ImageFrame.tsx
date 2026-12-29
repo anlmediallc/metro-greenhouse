@@ -44,7 +44,7 @@ export default function ImageFrame({
           aria-label="No image available"
           className="flex h-full w-full flex-col items-center justify-center gap-1 bg-[linear-gradient(135deg,#2a1d17,#141414)] text-center text-[var(--color-muted)]"
         >
-          <span className="text-[9px] tracking-[0.2em] text-[var(--color-brass)]">PRINCE OPTIMO</span>
+          <span className="text-[9px] tracking-[0.2em] text-[var(--color-brass)]">METRO GREENHOUSE</span>
           <span className="text-xs">Photography coming soon</span>
         </div>
       )}

@@ -10,6 +10,7 @@ import {
 } from '../../data/metroGreenhousePreview';
 import { METRO_BUSINESS_INFO } from '../../data/metroGreenhouseBusiness';
 import styles from './MetroSite.module.css';
+import MetroLogo from '../MetroLogo';
 
 const navigation = [
   ['Shop / Menu', '/menu'],
@@ -67,7 +68,7 @@ export function MetroHeader() {
     <header className={styles.header}>
       <nav className={styles.nav} aria-label="Main navigation">
         <Link href="/" className={styles.wordmark} aria-label={`${METRO_BUSINESS_INFO.storeName} home`}>
-          {METRO_BUSINESS_INFO.storeName}
+          <MetroLogo variant="compact" priority />
         </Link>
         <div className={styles.links}>
           {navigation.map(([label, href]) => (
@@ -144,7 +145,9 @@ export function MetroFooter() {
     <footer className={styles.footer}>
       <div className={styles.footerInner}>
         <div>
-          <Link href="/" className={styles.wordmark}>{METRO_BUSINESS_INFO.storeName}</Link>
+          <Link href="/" className={`${styles.wordmark} ${styles.footerWordmark}`}>
+            <MetroLogo variant="full" />
+          </Link>
           <p>Proposed premises · {METRO_BUSINESS_INFO.proposedPremises.verificationStatus}</p>
           <address className={styles.address}>
             <a href={METRO_DIRECTIONS_URL}>

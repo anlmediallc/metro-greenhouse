@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 165" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">Metro Greenhouse Cannabis Dispensary</title>
+  <text x="380" y="76" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="900" letter-spacing="-1.5">
+    <tspan fill="#FFFFFF">METRO</tspan><tspan dx="28" fill="#FF002F">GREEN</tspan><tspan fill="#8BDD00">HOUSE</tspan>
+  </text>
+  <path d="M45 99.5H715" fill="none" stroke="#E4C477" stroke-width="1.5"/>
+  <text x="380" y="142" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="7.5">CANNABIS DISPENSARY</text>
+</svg>

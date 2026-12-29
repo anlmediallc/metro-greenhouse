@@ -34,7 +34,7 @@ export default function EventShowcaseCard({
         />
         <div className="pointer-events-none absolute inset-0 bg-[rgba(13,13,13,0.35)]" />
         {age21plus && (
-          <span className="absolute left-3 top-3 bg-[var(--color-burgundy)] px-2 py-1 text-[10px] tracking-widest text-[#f0c4ca]">21+</span>
+          <span className="absolute left-3 top-3 border border-[var(--color-red)] bg-[var(--color-forest)] px-2 py-1 text-[10px] tracking-widest text-[var(--color-white)]">21+</span>
         )}
         {full && !isPast && (
           <span className="absolute right-3 top-3 bg-[var(--color-unavail)] px-2 py-1 text-[10px] tracking-widest text-[#f0c4ca]">SOLD OUT</span>
@@ -93,7 +93,7 @@ export default function EventShowcaseCard({
                 className={`w-full py-3 text-xs tracking-[0.1em] transition-colors duration-150 disabled:cursor-not-allowed ${
                   full
                     ? 'border border-[var(--color-border)] text-[var(--color-muted)]'
-                    : 'bg-[var(--color-burgundy)] text-[#f0c4ca] hover:bg-[#6d2330] disabled:opacity-60 disabled:hover:bg-[var(--color-burgundy)]'
+                    : 'bg-[var(--color-gold)] text-[var(--color-forest)] hover:bg-[var(--color-brass-hover)] disabled:opacity-60 disabled:hover:bg-[var(--color-gold)]'
                 }`}
               >
                 {full ? 'EVENT FULL' : 'RSVP NOW'}

@@ -99,6 +99,13 @@ describe('Metro Greenhouse preview', () => {
       expect(readFileSync(path).subarray(0, 4).toString('hex')).toBe('52494646');
     }
     expect(existsSync(join(publicDir, 'metro-greenhouse.svg'))).toBe(true);
+    const fullLogo = readFileSync(join(publicDir, 'metro-greenhouse-wordmark.svg'), 'utf8');
+    const compactLogo = readFileSync(join(publicDir, 'metro-greenhouse-compact.svg'), 'utf8');
+    expect(fullLogo).toContain('CANNABIS DISPENSARY');
+    expect(fullLogo).toContain('#FF002F');
+    expect(fullLogo).toContain('#8BDD00');
+    expect(fullLogo).toContain('#E4C477');
+    expect(compactLogo).toContain('#FFFFFF');
   });
 
   it('uses the flower photo on sample menu and product views and category photos on Home', () => {

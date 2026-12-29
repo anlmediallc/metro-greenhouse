@@ -1,18 +1,23 @@
 export const colors = {
-  obsidian: '#0D0D0D',
-  charcoal: '#191919',
-  elevated: '#24211F',
-  burgundy: '#571B24',
-  brass: '#B18A4B',
-  brassHover: '#C49A56',
-  cedar: '#5A3825',
-  ivory: '#F2E9DC',
-  muted: '#A8A29A',
-  border: '#393431',
-  available: '#587258',
-  limited: '#B38B45',
-  unavail: '#815050',
-  overlay: 'rgba(13,13,13,0.72)'
+  white: '#FFFFFF',
+  red: '#FF002F',
+  lime: '#8BDD00',
+  gold: '#E4C477',
+  forest: '#101F16',
+  charcoal: '#202522',
+  elevated: '#29302B',
+  muted: '#BCC7BF',
+  border: '#445149',
+  obsidian: '#101F16',
+  burgundy: '#FF002F',
+  brass: '#E4C477',
+  brassHover: '#F0DDAA',
+  cedar: '#202522',
+  ivory: '#FFFFFF',
+  available: '#8BDD00',
+  limited: '#E4C477',
+  unavail: '#6B3139',
+  overlay: 'rgba(16,31,22,0.72)'
 };
 
 export const spacing = {

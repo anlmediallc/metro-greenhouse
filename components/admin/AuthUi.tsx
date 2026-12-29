@@ -1,12 +1,13 @@
 import type { ButtonHTMLAttributes, InputHTMLAttributes, ReactNode } from 'react';
+import MetroLogo from '../MetroLogo';
 
 // Presentational only (no hooks), so it works in both server and client components.
 export function AuthShell({ title, subtitle, children }: { title: string; subtitle?: string; children: ReactNode }) {
   return (
     <main className="flex min-h-screen items-center justify-center bg-obsidian px-4 py-10 font-body text-ivory">
       <div className="w-full max-w-md">
-        <p className="text-center font-display text-sm uppercase tracking-[0.35em] text-brass">METRO GREENHOUSE</p>
-        <div className="mt-5 border border-border border-t-4 border-t-burgundy bg-charcoal px-6 py-8 shadow-2xl shadow-black/60 sm:px-10 sm:py-10">
+        <MetroLogo variant="full" className="mx-auto h-auto w-full max-w-[18rem]" priority />
+        <div className="mt-5 border border-border border-t-4 border-t-greenhouseRed bg-charcoal px-6 py-8 shadow-2xl shadow-black/60 sm:px-10 sm:py-10">
           <h1 className="font-display text-3xl font-semibold leading-tight text-ivory">{title}</h1>
           {subtitle ? <p className="mt-2 text-sm leading-relaxed text-muted">{subtitle}</p> : null}
           <div className="mt-8">{children}</div>
@@ -55,7 +56,7 @@ export function AuthField({ id, label, hint, error, className, ...input }: Field
 }
 
 export function AuthAlert({ kind, children }: { kind: 'error' | 'success'; children: ReactNode }) {
-  const tone = kind === 'error' ? 'border-red-400/60 bg-burgundy/30 text-red-100' : 'border-brass/60 bg-brass/10 text-ivory';
+  const tone = kind === 'error' ? 'border-red-400/60 bg-charcoal text-red-100' : 'border-brass/60 bg-brass/10 text-ivory';
   return (
     <div role={kind === 'error' ? 'alert' : 'status'} className={`border px-4 py-3 text-sm leading-relaxed ${tone}`}>
       {children}

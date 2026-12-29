@@ -11,7 +11,7 @@ export default function Page() {
   const sample: ProductUI = {
     id: 'p1',
     slug: 'sample-cig-1',
-    brand: 'Prince Optimo',
+    brand: 'Metro Greenhouse',
     name: 'Very Long Product Name Example That Should Wrap Gracefully In The Card Layout',
     shortDescription: 'A sample cigar for UI showcase',
     origin: 'Nicaragua',
@@ -34,7 +34,7 @@ export default function Page() {
     dateISO: '2026-09-01',
     time: '7:00 PM',
     shortDescription: 'An evening of fine smoke and conversation',
-    location: 'Prince Optimo',
+    location: 'Metro Greenhouse',
     capacityLabel: '12 spots left',
     age21plus: true,
   };
@@ -49,8 +49,8 @@ export default function Page() {
       <section className="mb-6">
         <h2 className="font-medium mb-2">Buttons</h2>
         <div className="flex gap-3">
-          <Button variant="brass">Primary Brass</Button>
-          <Button variant="burgundy">Primary Burgundy</Button>
+          <Button variant="brass">Primary Gold</Button>
+          <Button variant="burgundy">Forest with red accent</Button>
           <Button variant="outline">Outline</Button>
           <Button variant="ghost">Ghost</Button>
           <Button variant="destructive">Destructive</Button>

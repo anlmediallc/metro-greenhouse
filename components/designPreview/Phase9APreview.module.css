@@ -15,7 +15,8 @@
 .notice {
   padding: 0.65rem 1rem;
   color: var(--color-ivory);
-  background: var(--color-burgundy);
+  background: var(--color-forest);
+  border-bottom: 1px solid var(--color-red);
   text-align: center;
   font-size: 0.68rem;
   letter-spacing: 0.14em;

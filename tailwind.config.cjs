@@ -6,16 +6,21 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        obsidian: '#0D0D0D',
-        charcoal: '#191919',
-        elevated: '#24211F',
-        burgundy: '#571B24',
-        brass: '#B18A4B',
-        brassHover: '#C49A56',
-        cedar: '#5A3825',
-        ivory: '#F2E9DC',
-        muted: '#A8A29A',
-        border: '#393431'
+        forest: 'rgb(var(--color-forest-rgb) / <alpha-value>)',
+        charcoal: 'rgb(var(--color-charcoal-rgb) / <alpha-value>)',
+        white: 'rgb(var(--color-white-rgb) / <alpha-value>)',
+        greenhouseRed: 'rgb(var(--color-red-rgb) / <alpha-value>)',
+        houseLime: 'rgb(var(--color-lime-rgb) / <alpha-value>)',
+        signageGold: 'rgb(var(--color-gold-rgb) / <alpha-value>)',
+        obsidian: 'rgb(var(--color-forest-rgb) / <alpha-value>)',
+        elevated: 'rgb(var(--color-elevated-rgb) / <alpha-value>)',
+        burgundy: 'rgb(var(--color-red-rgb) / <alpha-value>)',
+        brass: 'rgb(var(--color-gold-rgb) / <alpha-value>)',
+        brassHover: 'rgb(var(--color-gold-hover-rgb) / <alpha-value>)',
+        cedar: 'rgb(var(--color-charcoal-rgb) / <alpha-value>)',
+        ivory: 'rgb(var(--color-white-rgb) / <alpha-value>)',
+        muted: 'rgb(var(--color-muted-rgb) / <alpha-value>)',
+        border: 'rgb(var(--color-border-rgb) / <alpha-value>)'
       },
       fontFamily: {
         display: ["'Cormorant Garamond'", 'Georgia', 'serif'],

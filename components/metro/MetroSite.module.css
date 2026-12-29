@@ -1,12 +1,12 @@
 .site {
-  --mg-forest: #19271d;
-  --mg-deep: #111d15;
-  --mg-card: #25372a;
-  --mg-cream: #f9f4e5;
-  --mg-cream-dim: #d8d8c4;
-  --mg-gold: #fff6cc;
-  --mg-gold-bright: #fbebaa;
-  --mg-line: rgba(255, 246, 204, 0.18);
+  --mg-forest: var(--color-forest);
+  --mg-deep: var(--color-forest);
+  --mg-card: var(--color-charcoal);
+  --mg-cream: var(--color-white);
+  --mg-cream-dim: #D5DDD7;
+  --mg-gold: var(--color-gold);
+  --mg-gold-bright: #F0DDAA;
+  --mg-line: rgba(255, 255, 255, 0.18);
   min-height: 60vh;
   color: var(--mg-cream);
   background: var(--mg-forest);
@@ -46,24 +46,24 @@
 
 .wordmark {
   display: inline-flex;
-  min-height: 2.75rem;
+  width: clamp(10rem, 24vw, 14rem);
   align-items: center;
-  padding: 0.6rem 0.85rem;
-  color: #32351e;
-  background: var(--mg-gold);
-  border-radius: 0.65rem;
-  font-family: Georgia, 'Times New Roman', serif;
-  font-size: clamp(1rem, 2.1vw, 1.4rem);
-  font-weight: 700;
-  letter-spacing: -0.035em;
-  line-height: 1;
-  text-decoration: none;
-  text-transform: uppercase;
+  flex: none;
+}
+
+.wordmark img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.footerWordmark {
+  width: min(100%, 19rem);
 }
 
 .wordmark:hover,
 .wordmark:focus-visible {
-  background: var(--mg-gold-bright);
+  opacity: 0.88;
 }
 
 .links {
@@ -94,14 +94,14 @@
   gap: 0.5rem;
   padding: 0 0.9rem;
   color: var(--mg-gold);
-  border: 1px solid rgba(255, 246, 204, 0.45);
+  border: 1px solid rgba(228, 196, 119, 0.45);
   border-radius: 0.65rem;
   font-weight: 700;
 }
 
 .visitLink:hover,
 .visitLink:focus-visible {
-  background: rgba(255, 246, 204, 0.08);
+  background: rgba(228, 196, 119, 0.08);
 }
 
 .menuButton {
@@ -237,9 +237,9 @@
 
 .accent {
   display: block;
-  color: var(--mg-gold);
-  font-family: Georgia, 'Times New Roman', serif;
-  font-style: italic;
+  color: var(--color-lime);
+  font-family: Arial, Helvetica, sans-serif;
+  font-style: normal;
   font-weight: 700;
   letter-spacing: -0.04em;
 }
@@ -267,7 +267,7 @@
   align-items: center;
   justify-content: center;
   padding: 0.7rem 1.25rem;
-  color: #32351e;
+  color: var(--mg-deep);
   background: var(--mg-gold);
   border: 1px solid var(--mg-gold);
   border-radius: 0.65rem;
@@ -289,7 +289,7 @@
 
 .outlineButton:hover,
 .outlineButton:focus-visible {
-  background: rgba(255, 246, 204, 0.1);
+  background: rgba(228, 196, 119, 0.1);
 }
 
 .heroAddress {
@@ -370,7 +370,7 @@
   height: 2.8rem;
   place-items: center;
   margin: 0 auto 1rem;
-  color: #32351e;
+  color: var(--mg-deep);
   background: var(--mg-gold);
   border-radius: 50%;
   font-size: 1.1rem;
@@ -420,7 +420,7 @@
   height: 3rem;
   place-items: center;
   color: var(--mg-gold);
-  background: rgba(255, 246, 204, 0.12);
+  background: rgba(228, 196, 119, 0.12);
   border-radius: 0.75rem;
   font-family: Georgia, 'Times New Roman', serif;
   font-size: 1.3rem;
@@ -440,7 +440,7 @@
   min-height: 1.8rem;
   align-items: center;
   padding: 0.2rem 0.6rem;
-  color: #242a1b;
+  color: var(--mg-deep);
   background: var(--mg-gold);
   border-radius: 999px;
   font-size: 0.7rem;
@@ -460,11 +460,11 @@
   place-items: center;
   margin-bottom: 1rem;
   padding: 1rem;
-  color: #32351e;
+  color: var(--mg-cream);
   background:
-    radial-gradient(circle at center, rgba(255, 246, 204, 0.3), transparent 50%),
+    radial-gradient(circle at center, rgba(228, 196, 119, 0.3), transparent 50%),
     repeating-linear-gradient(135deg, rgba(50, 53, 30, 0.06) 0 1px, transparent 1px 14px),
-    #e8e4d7;
+    var(--mg-card);
   border-radius: 0.8rem;
   text-align: center;
   font-size: 0.75rem;
@@ -541,7 +541,7 @@
   padding: 0.5rem 0.75rem;
   color: var(--mg-cream);
   background: var(--mg-deep);
-  border: 1px solid rgba(255, 246, 204, 0.4);
+  border: 1px solid rgba(228, 196, 119, 0.4);
   border-radius: 0.55rem;
 }
 

@@ -127,7 +127,7 @@ export function ImageManager({ images }: { images: AdminProductImage[] }) {
         <ol className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
           {sorted.map((img) => (
             <li key={img.id} className="rounded border border-[var(--color-border)] bg-[var(--color-obsidian)] p-2 text-xs">
-              <div className="flex aspect-square items-center justify-center rounded bg-[var(--color-burgundy)]/30 text-[var(--color-muted)]" aria-hidden="true">
+              <div className="flex aspect-square items-center justify-center rounded bg-[var(--color-red)]/10 text-[var(--color-muted)]" aria-hidden="true">
                 Preview
               </div>
               <p className="mt-2 break-words text-[var(--color-ivory)]">{img.alt_text || 'No alt text'}</p>
