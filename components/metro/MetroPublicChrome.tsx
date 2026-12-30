@@ -125,7 +125,7 @@ export function MetroWarnings() {
         <p>{rotatingWarnings[index]}</p>
       </div>
       <p className={styles.licensePending}>
-        Preview only · Client-provided legal entity unverified · Proposed premises pending OCM verification · License status and number not verified
+        Preview only · {METRO_BUSINESS_INFO.legalDisplayName} · Proposed premises pending OCM verification · License status and number not verified
       </p>
       <section className={styles.hopeLine} aria-labelledby="metro-hopeline-title">
         <h2 id="metro-hopeline-title">New York State HOPEline</h2>
@@ -154,7 +154,7 @@ export function MetroFooter() {
               {METRO_PREVIEW_ADDRESS}
             </a>
           </address>
-          <p>Client-provided legal entity: {METRO_BUSINESS_INFO.legalEntity.name} · Unverified.</p>
+          <p>Legal identity: {METRO_BUSINESS_INFO.legalDisplayName}</p>
           <p>OCM license status and number not verified.</p>
         </div>
         <div>

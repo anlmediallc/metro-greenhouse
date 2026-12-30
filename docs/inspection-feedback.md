@@ -1,6 +1,6 @@
 # Inspection feedback
 
-The informational website is available for pre-inspection review at [metro-greenhouse.netlify.app](https://metro-greenhouse.netlify.app/). Inspection has not yet been passed. Do not represent the business, license, or proposed premises as verified or approved without supporting records.
+The informational website is available for pre-inspection review at [metrogreenhouse.com](https://metrogreenhouse.com/). Inspection has not yet been passed. Do not represent the business, license, or proposed premises as verified or approved without supporting records.
 
 ## Feedback log
 

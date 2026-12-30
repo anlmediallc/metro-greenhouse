@@ -19,6 +19,7 @@ export default function ResponsibleUsePage() {
         <a href="https://cannabis.ny.gov/part-129-guidance">NY OCM Part 129 guidance</a> for advertising and warning requirements.
       </p>
       <p>This draft content requires review before publication.</p>
+      <p>Legal identity: {METRO_BUSINESS_INFO.legalDisplayName}. This responsible-use information does not establish a license or approval.</p>
     </MetroInfoPage>
   );
 }

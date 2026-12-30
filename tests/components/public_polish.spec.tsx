@@ -37,7 +37,7 @@ describe('metadata and SEO', () => {
   });
 
   it('uses the live site origin for the homepage canonical without assigning it to other pages', () => {
-    expect(rootMetadata.metadataBase?.toString()).toBe('https://metro-greenhouse.netlify.app/');
+    expect(rootMetadata.metadataBase?.toString()).toBe('https://metrogreenhouse.com/');
     expect(rootMetadata.alternates?.canonical).toBeUndefined();
     expect(homeMetadata.alternates?.canonical).toBe('/');
   });

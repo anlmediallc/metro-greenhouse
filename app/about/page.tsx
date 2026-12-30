@@ -16,7 +16,7 @@ export default function AboutPage() {
       <p>
         This site is a design preview for adults 21 and older. It does not show live inventory or accept orders or payments.
       </p>
-      <p>PRIMAFELLA LLC is client-provided and unverified. OCM license status and number are not verified.</p>
+      <p>Legal identity: {METRO_BUSINESS_INFO.legalDisplayName}. This identity is retained from the client-approved DOS filing receipt and is not an OCM license certificate. OCM license status and premises approval are not verified.</p>
     </MetroInfoPage>
   );
 }

@@ -383,7 +383,7 @@ export function MetroCompliancePage() {
           <h2 className={styles.cardTitle}>Client-provided business information and OCM verification</h2>
           <p><strong>Store name:</strong> {METRO_BUSINESS_INFO.storeName} (client-provided).</p>
           <p>
-            <strong>Legal entity:</strong> {METRO_BUSINESS_INFO.legalEntity.name} ({METRO_BUSINESS_INFO.legalEntity.source}; {METRO_BUSINESS_INFO.legalEntity.verificationStatus}).
+            <strong>Legal identity:</strong> {METRO_BUSINESS_INFO.legalDisplayName}. Entity type: {METRO_BUSINESS_INFO.legalEntity.entityType}. Source: {METRO_BUSINESS_INFO.legalEntity.source}. Filing receipt is not an OCM license certificate.
           </p>
           <p>
             <strong>Proposed premises:</strong> {METRO_PREVIEW_ADDRESS}. Status: {METRO_BUSINESS_INFO.proposedPremises.verificationStatus}. This is not represented as a licensed or approved premises.
@@ -400,7 +400,7 @@ export function MetroCompliancePage() {
 
           <h2 className={styles.cardTitle}>Documentation currently missing</h2>
           <ul>
-            <li>OCM verification of the client-provided legal entity PRIMAFELLA LLC, license certificate and number, current status, and licensed operator.</li>
+            <li>OCM verification of the client-approved legal identity, license certificate and number, current status, licensed operator, and licensed premises.</li>
             <li>OCM approval of the proposed premises address, Certificate of Occupancy or equivalent local code approval, site plan, and floor plan.</li>
             <li>Signed Retail Attestation Survey and evidence used to support each readiness requirement.</li>
             <li>Operational Metrc/STS credentials and an integrated inventory/POS system; secure inventory storage and monitored security controls.</li>
@@ -433,7 +433,7 @@ export function MetroCompliancePage() {
             <li><a href="https://cannabis.ny.gov/part-129-guidance">NY OCM Part 129 Marketing &amp; Advertising Guidance</a></li>
             <li><a href="https://cannabis.ny.gov/adult-use">NY Adult-Use Cannabis and dispensary verification</a></li>
           </ul>
-          <p><strong>Status:</strong> Preview only. PRIMAFELLA LLC is client-provided but unverified. The proposed address is pending OCM verification. No license number or status has been verified.</p>
+          <p><strong>Status:</strong> Preview only. {METRO_BUSINESS_INFO.legalDisplayName} is identified from the client-approved DOS filing receipt. The proposed address is pending OCM verification. No OCM license number or status has been verified.</p>
         </article>
       </div>
     </div>
@@ -454,7 +454,7 @@ export function MetroContactPage() {
           <address className={styles.address}>{METRO_PREVIEW_ADDRESS}</address>
           <p>Hours, phone, email, and social links are pending confirmation.</p>
           <a className={styles.button} href={METRO_DIRECTIONS_URL}>Get directions</a>
-          <p>Client-provided legal entity: {METRO_BUSINESS_INFO.legalEntity.name} · Unverified.</p>
+          <p>Legal identity: {METRO_BUSINESS_INFO.legalDisplayName}</p>
           <p>OCM license status and number not verified.</p>
         </article>
       </div>

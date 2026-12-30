@@ -14,6 +14,7 @@ export default function ReturnsPage() {
         No orders can be placed through this preview. Cancellation, refund, and return policies have not been supplied or approved.
       </p>
       <p>This is draft copy only. An approved policy is required before any ordering service launches.</p>
+      <p>Draft policy for {METRO_BUSINESS_INFO.legalDisplayName}; no return or cancellation terms are represented as approved.</p>
     </MetroInfoPage>
   );
 }

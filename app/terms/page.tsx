@@ -17,6 +17,7 @@ export default function TermsPage() {
         Business terms, service eligibility, taxes, and any retail conditions must be provided and approved before a live service launches.
       </p>
       <p>This is draft copy, not approved terms.</p>
+      <p>These draft terms apply to {METRO_BUSINESS_INFO.legalDisplayName} and are not an approved operating agreement or retail policy.</p>
     </MetroInfoPage>
   );
 }

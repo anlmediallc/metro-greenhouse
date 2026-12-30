@@ -1,10 +1,19 @@
 export const METRO_BUSINESS_INFO = {
   storeName: 'METRO GREENHOUSE',
-  siteUrl: 'https://metro-greenhouse.netlify.app',
+  assumedName: 'METRO GREENHOUSE',
+  siteUrl: 'https://metrogreenhouse.com',
   legalEntity: {
-    name: 'PRIMAFELLA LLC',
-    source: 'Client-provided',
-    verificationStatus: 'Unverified',
+    name: 'GREENLEAF CANNABIS INNOVATIONS INC.',
+    dosId: '7157016',
+    entityType: 'Domestic Business Corporation',
+    source: 'Client-approved New York State Department of State assumed-name filing receipt',
+    verificationStatus: 'Client-approved',
+  },
+  legalDisplayName: 'GREENLEAF CANNABIS INNOVATIONS INC. d/b/a METRO GREENHOUSE',
+  legalEntityCorrection: {
+    previousName: 'PRIMAFELLA LLC',
+    correctedOn: '2026-12-30',
+    reason: 'The client provided and approved an official New York State Department of State assumed-name filing receipt identifying GREENLEAF CANNABIS INNOVATIONS INC. d/b/a METRO GREENHOUSE.',
   },
   proposedPremises: {
     address: '56-19 Metropolitan Avenue, Ridgewood, NY 11385, United States',
@@ -25,7 +34,7 @@ export const METRO_BUSINESS_INFO = {
     datasetUpdatedOn: '2026-12-18',
     result: 'No exact match returned by the OCM Current OCM Licenses dataset.',
     details:
-      'Queries for PRIMAFELLA in the entity name, METRO GREENHOUSE in the DBA, and an address beginning 56-19 Metropolitan returned no records. No license number, status, or licensed premises could be verified.',
+      'Prior checks searched the then-supplied entity name and METRO GREENHOUSE as the DBA at the proposed address. No records were returned. No license number, status, or licensed premises could be verified.',
     limitation:
       'A no-match result in this dataset does not establish that no application or license exists. Confirm with OCM and client-issued records before representing the business or premises as licensed or approved.',
   },
@@ -34,7 +43,7 @@ export const METRO_BUSINESS_INFO = {
     exactAgendaText:
       'Proposed Retail Cannabis Dispensary at 56-19 Metropolitan Avenue in Ridgewood, Queens, NY',
     result:
-      'The notice identifies the location as proposed but does not identify PRIMAFELLA LLC or establish an OCM license or approved premises.',
+      'The notice identifies the location as proposed but does not identify the corrected legal identity or establish an OCM license or approved premises.',
   },
 } as const;
 

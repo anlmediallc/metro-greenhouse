@@ -2,7 +2,7 @@
 
 This is the Metro Greenhouse Next.js 14 App Router application. The project root is the folder containing `package.json`, `next.config.js`, and `netlify.toml`. Do not deploy the separate project under `design reference/`.
 
-The live pre-inspection informational site is [metro-greenhouse.netlify.app](https://metro-greenhouse.netlify.app/). Its production source is the `main` branch of [anlmediallc/metro-greenhouse](https://github.com/anlmediallc/metro-greenhouse).
+The live pre-inspection informational site is [metrogreenhouse.com](https://metrogreenhouse.com/). Its production source is the `main` branch of [anlmediallc/metro-greenhouse](https://github.com/anlmediallc/metro-greenhouse).
 
 ## Local development and checks
 
@@ -34,7 +34,7 @@ Do not copy `.env` files into Netlify or source control. Add only client-approve
 
 ## Current site behavior
 
-The public site uses METRO GREENHOUSE branding and identifies PRIMAFELLA LLC as client-provided information. The proposed Ridgewood address and unconfirmed business details remain clearly marked as pending. The site is suitable for pre-inspection review as an informational, non-transactional website; sample products and prices remain illustrative and not for sale.
+The public site uses METRO GREENHOUSE branding and identifies GREENLEAF CANNABIS INNOVATIONS INC. d/b/a METRO GREENHOUSE using the client-approved DOS assumed-name filing receipt. DOS ID 7157016 and entity type are retained in the internal business configuration only. The assumed-name filing is not an OCM license certificate. The proposed Ridgewood address and OCM license/premises status remain clearly marked as pending. The prior legal entity name PRIMAFELLA LLC is retained only in historical correction records. The site is suitable for pre-inspection review as an informational, non-transactional website; sample products and prices remain illustrative and not for sale.
 
 The age gate, New York cannabis warnings, and HOPEline remain in the shared public layout. Ordering, payments, delivery, promotions, and live Dutchie integration are disabled. Keep these safeguards and pending labels in place when applying inspector feedback. Do not modify Supabase databases, write permissions, or production infrastructure as part of website preparation.
 

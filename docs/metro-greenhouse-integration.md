@@ -10,16 +10,25 @@ The shared age confirmation is a client-side entry screen. It is not server-side
 
 ## Client-provided business information and verification log
 
-Checked against official sources on **2026-12-19**:
+Checked against available OCM sources on **2026-12-19**; corrected for the client-approved DOS filing receipt on **2026-12-30**:
 
 - **Store name:** METRO GREENHOUSE, client-provided.
-- **Legal entity:** PRIMAFELLA LLC, client-provided and not verified against OCM records.
+- **Legal entity:** GREENLEAF CANNABIS INNOVATIONS INC.
+- **Registered assumed name (DBA):** METRO GREENHOUSE.
+- **DOS ID:** 7157016.
+- **Entity type:** Domestic Business Corporation.
+- **DOS filing status:** Client-approved official filing receipt supplied for the website; the receipt is not an OCM cannabis license certificate.
+- **OCM license status and premises approval:** Not verified.
 - **Proposed premises:** 56-19 Metropolitan Avenue, Ridgewood, NY 11385, United States. This remains a proposed address pending OCM verification; it is not represented as licensed or approved premises.
 - **License number and status:** Not verified. No license number was identified.
 - **Public phone, email, and business hours:** Pending client confirmation; none are published or invented.
-- **OCM Current OCM Licenses dataset:** The OCM-published dataset was queried for an entity name containing `PRIMAFELLA`, a DBA containing `METRO GREENHOUSE`, and an address beginning `56-19 Metropolitan`. No matching rows were returned. Dataset metadata showed an update on 2026-12-18. This is a no-match result, not proof that no application or license exists.
+- **OCM Current OCM Licenses dataset:** The earlier OCM-published dataset query used the then-supplied entity name and DBA, plus an address beginning `56-19 Metropolitan`. No matching rows were returned. Dataset metadata showed an update on 2026-12-18. This is a no-match result, not proof that no application or license exists.
 - **OCM Dispensary Location Verification:** Reviewed as an official reference for public dispensary location verification. A public-location listing does not establish that the proposed premises is approved.
-- **Queens Community Board 5 notice:** The July 6, 2026 committee agenda describes a “Proposed Retail Cannabis Dispensary at 56-19 Metropolitan Avenue in Ridgewood, Queens, NY.” This corroborates that the address was discussed as proposed; it does not identify PRIMAFELLA LLC or establish OCM licensure or premises approval.
+- **Queens Community Board 5 notice:** The July 6, 2026 committee agenda describes a “Proposed Retail Cannabis Dispensary at 56-19 Metropolitan Avenue in Ridgewood, Queens, NY.” This corroborates that the address was discussed as proposed; it does not establish OCM licensure or premises approval.
+
+### Historical correction record
+
+The previously published legal name was **PRIMAFELLA LLC**. It is retained here solely to document the reason for correction. The client later supplied an official New York State Department of State assumed-name filing receipt identifying **GREENLEAF CANNABIS INNOVATIONS INC. d/b/a METRO GREENHOUSE**, DOS ID **7157016**, entity type **Domestic Business Corporation**. PRIMAFELLA LLC must not be presented as current public legal information.
 
 Official references:
 
@@ -31,7 +40,8 @@ The centralized public-safe business configuration is `data/metroGreenhouseBusin
 
 ### Internal compliance checklist update
 
-- Record PRIMAFELLA LLC as client-provided, not OCM-verified.
+- Publicly use GREENLEAF CANNABIS INNOVATIONS INC. d/b/a METRO GREENHOUSE from the client-approved DOS filing receipt.
+- Do not present DOS ID 7157016 as a cannabis license number.
 - Keep the proposed Ridgewood address pending OCM verification and separate from any approved licensed-premises address.
 - Obtain official license certificate/number, current license status, and premises approval documents before publishing licensed-business claims.
 - Confirm public contact details and business hours with the client. Keep all of them unpublished until confirmed.

@@ -66,7 +66,7 @@ describe('Metro Greenhouse preview', () => {
     const html = renderToString(<MetroCompliancePage />);
     expect(html).toContain('cannabis.ny.gov/au-retail-compliance-pack');
     expect(html).toContain('cannabis.ny.gov/part-129-guidance');
-    expect(html).toContain('PRIMAFELLA LLC');
+    expect(html).toContain('GREENLEAF CANNABIS INNOVATIONS INC.');
     expect(html).toContain('56-19 Metropolitan Avenue, Ridgewood, NY 11385, United States');
     expect(html).toContain('Pending OCM verification');
     expect(html).toContain('Not verified');
@@ -79,8 +79,11 @@ describe('Metro Greenhouse preview', () => {
 
   it('keeps verified and client-provided business fields centralized without private email', () => {
     expect(METRO_BUSINESS_INFO.storeName).toBe('METRO GREENHOUSE');
-    expect(METRO_BUSINESS_INFO.legalEntity.name).toBe('PRIMAFELLA LLC');
-    expect(METRO_BUSINESS_INFO.legalEntity.verificationStatus).toBe('Unverified');
+    expect(METRO_BUSINESS_INFO.legalEntity.name).toBe('GREENLEAF CANNABIS INNOVATIONS INC.');
+    expect(METRO_BUSINESS_INFO.assumedName).toBe('METRO GREENHOUSE');
+    expect(METRO_BUSINESS_INFO.legalEntity.dosId).toBe('7157016');
+    expect(METRO_BUSINESS_INFO.legalEntity.entityType).toBe('Domestic Business Corporation');
+    expect(METRO_BUSINESS_INFO.legalEntity.verificationStatus).toBe('Client-approved');
     expect(METRO_BUSINESS_INFO.proposedPremises.verificationStatus).toBe('Pending OCM verification');
     expect(METRO_BUSINESS_INFO.license.number).toBeNull();
     expect(METRO_BUSINESS_INFO.license.status).toBe('Not verified');
